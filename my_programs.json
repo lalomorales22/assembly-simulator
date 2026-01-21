@@ -1,0 +1,5 @@
+{
+  "MIPS": {
+    "adding": "# MIPS: Adding two numbers\n# Store them, add them, save result\n\nli $t0, 25       # Load first number into $t0\nli $t1, 17       # Load second number into $t1\nli $t2, 22\t\t # testing\n\nadd $t2, $t0, $t1 # Add: $t2 = $t0 + $t1\n# Result: $t2 now contains 42"
+  }
+}
